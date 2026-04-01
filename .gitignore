@@ -1,0 +1,13 @@
+# Visual Studio 暫存與編譯檔案
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.cache
+*.log
+
+# 作業系統暫存檔
+Thumbs.db
+ehthumbs.db
+Desktop.ini
